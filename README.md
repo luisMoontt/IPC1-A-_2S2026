@@ -1,2 +1,3 @@
-# IPC1-A-_2S2026
-Practica I - PACMAN
+# PAC-MAN 
+##IPC1 - Practica 1
+---
