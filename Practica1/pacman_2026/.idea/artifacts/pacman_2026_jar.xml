@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="pacman_2026:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/pacman_2026_jar</output-path>
+    <root id="archive" name="pacman_2026.jar">
+      <element id="module-output" name="pacman_2026" />
+    </root>
+  </artifact>
+</component>
